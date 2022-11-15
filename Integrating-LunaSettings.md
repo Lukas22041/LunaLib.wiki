@@ -55,6 +55,7 @@ public class Example
 ## **Save Location**
 Any data that is not marked as "newGame" will be saved to saves/common/LunaSettings/modname.json.data  
 This file will be automaticly created, and have new values added to it if the CSV gets updated.
+If you need to, you can delete the file and it will be re-generated on the next launch with its default settings.
 
 Any data marked as "newGame" gets saved in to the Global Sector Memory after the save gets created, and wont appear in the .json.
 
