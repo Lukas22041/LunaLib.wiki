@@ -6,7 +6,7 @@ Values are either saved in to a Json, or saved in to the Memory of the Sector or
 
 ## **Getting Started**
 
-To get started, you first need to create a LunaSettings.csv File in mod/data/config/LunaSettings.csv.
+To get started, you first need to create a LunaSettings.csv File in mod/data/config/LunaSettings.csv.   
 This file is used to tell the mod what variables you need, what types they are, what the default settings are, and other UI related information. The CSV itself does not save any data.
 
 I recommend to just copy the existing one from the LunaLib mod folder. 
@@ -51,4 +51,9 @@ public class Example
 }
 ```
 
+## **Save Location**
+Any data that is not marked as "newGame" will be saved to saves/common/LunaSettings/modname.json.data  
+This file will be automaticly created, and have new values added to it if the CSV gets updated.
+
+Any data marked as "newGame" gets saved in to the Global Sector Memory after the save gets created, and wont appear in the .json.
 
