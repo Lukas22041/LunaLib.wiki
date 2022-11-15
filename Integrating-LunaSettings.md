@@ -33,7 +33,7 @@ public class Example
 
 ```
 
-The First Variable in getString() is the ModID, secondly is the FieldID, and lastly is a boolean checking if the value is save-specifc or not.  
+The First Variable in getString() is the ModID, secondly is the FieldID, and lastly is a boolean checking if the value is save-specifc or not. 
 If "newGame" is set to true in the LunaSettings.csv, this has to be set to true, otherwise set it to false.
 
 If you want to keep LunaLib as a soft dependency, you want to surround the call with a check. This will let users not have the Lib, but still have your mod playable (asuming no other functions of the Library are used), with it using its default setting in that case.
