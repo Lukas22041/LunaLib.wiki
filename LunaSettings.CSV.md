@@ -5,6 +5,7 @@ The ID of the mod adding the field.
 ## fieldID
 
 The ID of the Field you are creating. This ID is used to access the data ingame.
+It is good practice to include the modID in front of the field name, to avoid having conflicts with other mods.
 
 ## fieldName
 
