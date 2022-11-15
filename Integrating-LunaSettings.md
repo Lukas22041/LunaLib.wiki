@@ -1,6 +1,5 @@
 LunaSettings is an UI-Based Config Solution.  
 It can read and save Settings from within the game, either during the process of creating a new game, or in the middle of a save. 
-Values are either saved in to a Json, or saved in to the Memory of the Sector or new game creation, depending on what usecase you need.
 
 ![](https://cdn.discordapp.com/attachments/1016810965569916948/1042151800905682974/java_3QETMzYY9X.png)
 
