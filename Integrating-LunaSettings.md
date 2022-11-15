@@ -5,7 +5,7 @@ It can read and save Settings from within the game, either during the process of
 
 ## **Getting Started**
 
-To get started, you first need to create a LunaSettings.csv File in mod/data/config/LunaSettings.csv.   
+To get started, you first need to create a LunaSettings.csv File in /data/config/LunaSettings.csv.   
 This file is used to tell the mod what variables you need, what types they are, what the default settings are, and other UI related information. The CSV itself does not save any data.
 
 I recommend to just copy the existing one from the LunaLib mod folder. 
