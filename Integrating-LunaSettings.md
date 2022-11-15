@@ -1,1 +1,54 @@
-a
+LunaSettings is an UI-Based Config Solution.  
+It can read and save Settings from within the game, either during the process of creating a new game, or in the middle of a save. 
+Values are either saved in to a Json, or saved in to the Memory of the Sector or new game creation, depending on what usecase you need.
+
+![](https://cdn.discordapp.com/attachments/1016810965569916948/1042151800905682974/java_3QETMzYY9X.png)
+
+## **Getting Started**
+
+To get started, you first need to create a LunaSettings.csv File in mod/data/config/LunaSettings.csv.
+This file is used to tell the mod what variables you need, what types they are, what the default settings are, and other UI related information. The CSV itself does not save any data.
+
+I recommend to just copy the existing one from the LunaLib mod folder. 
+To find out what each Column does, read up on it [Here](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV).
+
+Once setup, the Settings can either be accessed from the "Mod Options" button during newgame creation, or by pressing F2 within the Campaign.
+
+## **Accessing the data**
+
+Now that you have your variables setup, accessing them can be done by using the LunaSettings class. The Class has getter methods for the different
+types of variables.
+
+```java
+import lunalib.lunaSettings.LunaSettings;
+
+public class Example
+{
+    public void exampleMethod()
+    {
+        String exampleString = LunaSettings.getString("ModID", "FieldID", false);
+    }
+}
+
+```
+
+The First Variable in getString() is the ModID, secondly is the FieldID, and lastly is a boolean checking if the value is save-specifc or not.  
+If "newGame" is set to true in the LunaSettings.csv, this has to be set to true, otherwise set it to false.
+
+If you want to keep LunaLib as a soft dependency, you want to surround the call with a check. This will let users not have the Lib, but still have your mod playable (asuming no other functions of the Library are used), with it using its default setting in that case.
+
+```java
+public class Example
+{
+    public void exampleMethod()
+    {
+        String exampleString = "defaultString";
+        if (Global.getSettings().getModManager().isModEnabled("lunalib"))
+        {
+            exampleString = LunaSettings.getString("ModID", "FieldID", false);
+        }
+    }
+}
+```
+
+
