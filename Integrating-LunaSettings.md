@@ -13,7 +13,7 @@ It can also be [downloaded from the git](https://raw.githubusercontent.com/Lukas
 
 To find out what each Column does, [read up on it here](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV).
 
-Once setup, the Settings can either be accessed from the "Mod Settings" button during newgame creation, or by pressing F2 within the Campaign.
+Once setup, the Settings Menu can either be accessed from the "Mod Settings" button during a new game creation, or by pressing F2 within the Campaign.
 
 ## **Accessing the data**
 
