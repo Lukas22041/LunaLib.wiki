@@ -8,7 +8,9 @@ It can read and save Settings from within the game, either during the process of
 To get started, you first need to create a LunaSettings.csv File in /data/config/LunaSettings.csv.   
 This file is used to tell the mod what variables you need, what types they are, what the default settings are, and other UI related information. The CSV itself does not save any data.
 
-I recommend to just copy the existing one from the LunaLib mod folder. 
+I recommend to just copy the existing one from the LunaLib mod folder. It includes an example for each type.  
+It can also be downloaded from [Here](https://raw.githubusercontent.com/Lukas22041/LunaLib/main/data/config/LunaSettings.csv) (Press CTRL + S to save it)  
+
 To find out what each Column does, read up on it [Here](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV).
 
 Once setup, the Settings can either be accessed from the "Mod Settings" button during newgame creation, or by pressing F2 within the Campaign.
