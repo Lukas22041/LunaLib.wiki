@@ -11,7 +11,7 @@ This file is used to tell the mod what variables you need, what types they are, 
 I recommend to just copy the existing one from the LunaLib mod folder. 
 To find out what each Column does, read up on it [Here](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV).
 
-Once setup, the Settings can either be accessed from the "Mod Options" button during newgame creation, or by pressing F2 within the Campaign.
+Once setup, the Settings can either be accessed from the "Mod Settings" button during newgame creation, or by pressing F2 within the Campaign.
 
 ## **Accessing the data**
 
