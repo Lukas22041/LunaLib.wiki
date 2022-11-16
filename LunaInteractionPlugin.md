@@ -36,5 +36,5 @@ Creates a cost panel, requires a map of Commodity IDs and the cost. Setting Bord
 Returns true if the players cargo contains all required commodities.  
 
 **triggerDefenders**  
-Creates a battle with Defenders, if a fleet is found in the local memory $defenderFleet.
+Creates a battle with Defenders, if a fleet is found in the local memory $defenderFleet.  
 Calls defeatedDefenders() after the fight.
