@@ -1,5 +1,7 @@
 A wrapper around InteractionDialogPlugin.  
-Notably, it creates default variables for most of the commonly used classes and adds a few utility methods. Mostly intended to make creating new InteractionDialogs quicker and removing some bloat from the class.
+Notably, it creates default variables for most of the commonly used classes and adds a few utility methods. Mostly intended to make creating new InteractionDialogs quicker and removing some bloat from the class.  
+Also introduces some methods that can come in handy for specific use cases.
+
 To make use of it, simply extend a class with it, instead of an InteractionDialogPlugin
 
 ## Default Variables
