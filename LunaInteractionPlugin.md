@@ -41,3 +41,36 @@ Returns true if the players cargo contains all required commodities.
 **triggerDefenders**  
 Creates a battle with Defenders, if a fleet is found in the local memory $defenderFleet.  
 Calls defeatedDefenders() after the fight.
+
+## Example Class
+
+```Java
+import lunalib.lunaWrappers.LunaInteractionPlugin;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Example extends LunaInteractionPlugin
+{
+    @Override
+    public void start()
+    {
+        Map<String, Integer> commodities = new HashMap<String, Integer>();
+        commodities.put("organs", 60);
+        commodities.put("hand_weapons", 200);
+
+        textPanel.addPara("Your fleet arrives at the most famous pirate base. \n" +
+                "As you make your way towards the docks, you get stopped by security. " +
+                "If you want to continue inwards, they expect us to pay a little \"Donation\"\n");
+
+        textPanel.addPara("Required Materials: ");
+
+        Boolean metRequirement = createCostPanel(commodities, true);
+        optionPanel.addOption("Donate items", "DONATE");
+        optionPanel.setEnabled("DONATE", metRequirement);
+        addLeaveOption();
+    }
+}
+```
+
+![](https://cdn.discordapp.com/attachments/1016810965569916948/1042241247810699355/image.png)
