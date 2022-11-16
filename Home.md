@@ -1,8 +1,11 @@
 **LunaLib Wiki**
 
-The Wiki for the LunaLib mod. You can find explanations and examples of available features within the Lib here.
+The Wiki for the LunaLib mod. You can find explanations and examples of available features within the Lib here.  
+While this is not intended to be a community-driven library like MagicLib, if you feel like you have something you want to add, feel free to message me on discord under @Lukas04#0856
 
-
+## Credits
+**SpeedRacer, President Matt Damon:** Provided me with help for the Custom UI Screens.  
+**Wisp:** Generaly very helpful, helped with getting to know Kotlin. LunaMemory is inspired by his Memory Delegates.
 
 ## Wiki
 
