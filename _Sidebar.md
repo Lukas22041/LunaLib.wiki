@@ -15,3 +15,4 @@
 **Misc**
 
 * [LunaMisc](https://github.com/Lukas22041/LunaLib/wiki/LunaMisc)
++ [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
