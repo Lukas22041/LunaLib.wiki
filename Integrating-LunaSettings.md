@@ -3,6 +3,15 @@ It can read and save Settings from within the game, either during the process of
 
 ![](https://cdn.discordapp.com/attachments/1016810965569916948/1042151800905682974/java_3QETMzYY9X.png)
 
+## Why use this, instead of MagicSettings?
+Both implementations come with advantages and disadvantages. 
+MagicSettings is slightly faster to implement, and allows Lists and Maps in its configs.
+
+LunaSettings in exchange comes with the ability to:  
+-> Modify settings ingame  
+-> Persist through different mod versions, as the data is not stored in the mod folder  
+-> Have configs be save-specific.  
+
 ## **Getting Started**
 
 To get started, you first need to create a LunaSettings.csv File in /data/config/LunaSettings.csv.   
@@ -60,4 +69,5 @@ This file will be automaticly created, and have new values added to it if the CS
 If you need to, you can delete the file and it will be re-generated on the next launch with its default settings.
 
 Any data marked as "newGame" gets saved in to the Global Sector Memory after the save gets created, and wont appear in the .json.
+This also means that, if save-specific data needs to be used in Combat, it has to be loaded before the start of combat.
 
