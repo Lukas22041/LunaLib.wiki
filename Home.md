@@ -12,7 +12,7 @@ The Wiki for the LunaLib mod. You can find explanations and examples of availabl
 **Wrappers**
 
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
-* [LunaInteractionDialog](https://github.com/Lukas22041/LunaLib/wiki/LunaInteractionDialog)
+* [LunaInteractionDialog](https://github.com/Lukas22041/LunaLib/wiki/LunaInteractionPlugin)
 
 **Misc**
 
