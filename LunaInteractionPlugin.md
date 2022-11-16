@@ -70,6 +70,18 @@ public class Example extends LunaInteractionPlugin
         optionPanel.setEnabled("DONATE", metRequirement);
         addLeaveOption();
     }
+
+    @Override
+    public void optionSelected(String optionText, Object optionData) {
+        super.optionSelected(optionText, optionData);
+
+        if (optionData == "DONATE") donated();
+    }
+
+    public void donated()
+    {
+        //Do Stuff
+    }
 }
 ```
 
