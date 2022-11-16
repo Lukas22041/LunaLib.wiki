@@ -1,4 +1,4 @@
-LunaMemory is a utility class that can be used to interact with the MemoryAPI more conveniently.  
+A utility class that can be used to interact with the MemoryAPI more conveniently.  
 No data, except the ID is stored within the LunaMemory object. It only makes calls to return the value of the ID its assigned to.  
 
 Instantiation requires an ID, that ID will be the ID of the Memory Entry. The ID should not include the & symbol.  
