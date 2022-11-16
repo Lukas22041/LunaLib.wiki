@@ -4,6 +4,8 @@ The Wiki for the LunaLib mod. You can find explanations and examples of availabl
 
 
 
+## Wiki
+
 **LunaSettings**
 
 * [Integrating LunaSettings](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaSettings)
@@ -17,3 +19,4 @@ The Wiki for the LunaLib mod. You can find explanations and examples of availabl
 **Misc**
 
 * [LunaMisc](https://github.com/Lukas22041/LunaLib/wiki/LunaMisc)
+* [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
