@@ -7,6 +7,7 @@ While this is not intended to be a community-driven library like MagicLib, if yo
 
 ## Wiki
 
+* [Integrating LunaLib in to your mod](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaLib-in-to-your-mod)
 
 **LunaSettings**
 
