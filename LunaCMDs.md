@@ -12,6 +12,8 @@ add -> Adds the Submarket to the market.
 remove -> Removes the Submarket from the market.  
 toggle -> Adds/Removes the Submarket depending on if its already available or not.  
 
+
+
 ### LunaSubmarketCMD
 A script handling industries for rules. 
 
