@@ -7,6 +7,7 @@ While this is not intended to be a community-driven library like MagicLib, if yo
 
 ## Wiki
 
+
 **LunaSettings**
 
 * [Integrating LunaSettings](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaSettings)
@@ -21,6 +22,9 @@ While this is not intended to be a community-driven library like MagicLib, if yo
 * [LunaMisc](https://github.com/Lukas22041/LunaLib/wiki/LunaMisc)
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
 * [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)
+
+**Misc**
+
 * [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
 
 ## Credits
