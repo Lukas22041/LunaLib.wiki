@@ -23,10 +23,10 @@ Non-Exhaustive list of some of the methods. Most methods from InteractionDialogP
 **start()**  
 Gets called by the Wrapper after the class initialised. It is the only method that has to be implemented.
 
-**clear()**
+**clear()**  
 clears the text panel and options panel
 
-**reset()**
+**reset()**  
 clears the text panel and options panel, then calls the start() method.
 
 **closeDialog**  
