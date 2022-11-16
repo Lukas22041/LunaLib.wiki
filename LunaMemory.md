@@ -50,4 +50,4 @@ public class IntelMessage
 
 ```
 
-Keep in mind that using this class Outside of a combat context will always return null, as MemoryAPI is a CampaignEngine class.
+Keep in mind that using this class Outside of a Campaign context will cause issues, as MemoryAPI is a CampaignEngine class.
