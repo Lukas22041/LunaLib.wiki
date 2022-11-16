@@ -16,4 +16,7 @@
 * [LunaMisc](https://github.com/Lukas22041/LunaLib/wiki/LunaMisc)
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
 * [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)
+
+**Misc**
+
 * [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
