@@ -7,8 +7,8 @@ LunaLib requires LazyLib, so you want to include this too, if you havent already
 	{
 		"id": "lw_lazylib",
 		"name": "LazyLib",
-		},
-		{
+	},
+	{
 		"id": "lunalib",
 		"name": "LunaLib",
 	},
