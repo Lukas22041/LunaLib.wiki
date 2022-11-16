@@ -3,8 +3,8 @@ A variety of scripts that can be called from rules.csv as scripts or as conditio
 ### LunaSubmarketCMD  
 A script handling submarkets for rules. 
 
-**Syntax**
-LunaSubmarketCMD < keyword > < SubmarketID > 
+
+**Syntax:** LunaSubmarketCMD < keyword > < SubmarketID > 
 
 **Keywords:**  
 has -> Checks if the Market has the Submarket, returns true for a condition if it does.  
@@ -17,8 +17,7 @@ toggle -> Adds/Removes the Submarket depending on if its already available or no
 ### LunaSubmarketCMD
 A script handling industries for rules. 
 
-**Syntax**
-LunaIndustryCMD < keyword > < IndustryID > 
+**Syntax**: LunaIndustryCMD < keyword > < IndustryID > 
 
 **Keywords:**  
 has -> Checks if the Market has the Industry, returns true for a condition if it does.  
