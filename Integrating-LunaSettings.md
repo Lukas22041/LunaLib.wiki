@@ -38,7 +38,7 @@ If "newGame" is set to true in the LunaSettings.csv, this has to be set to true,
 
 NewGame Settings are inserted in to memory onNewGame() in LunaLib's modplugin, so i suggest to only load Variables in one of the other onNewGame() methods, to ensure that you arent calling them before the Settings are available. Global Settings should be available at all times, except ApplicationLoad.
 
-If you want to keep LunaLib as a soft dependency, you want to surround the call with a check. This will let users not have the Lib, but still have your mod playable (asuming no other functions of the Library are used), with it using its default setting in that case.
+If you want to keep LunaLib as a soft dependency, you want to surround the call with a check. This way users could use your mod without this dependency (asuming no other functions of the Library are used), aslong as you provide some default setting to your variable.
 
 ```java
 public class Example
