@@ -10,7 +10,7 @@
 **Wrappers**
 
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
-* [LunaInteractionDialog](https://github.com/Lukas22041/LunaLib/wiki/LunaInteractionDialog)
+* [LunaInteractionDialog](https://github.com/Lukas22041/LunaLib/wiki/LunaInteractionPlugin)
 
 **Misc**
 
