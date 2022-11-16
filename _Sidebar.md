@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/Lukas22041/LunaLib/wiki)
+* [Integrating LunaLib in to your mod](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaLib-in-to-your-mod)
 
 **LunaSettings**
 
