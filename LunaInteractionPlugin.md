@@ -23,6 +23,9 @@ Non-Exhaustive list of some of the methods. Most methods from InteractionDialogP
 **start()**  
 Gets called by the Wrapper after the class initialised. It is the only method that has to be implemented.
 
+**closeDialog**  
+immediately closes the dialog upon being called.  
+
 **addLeaveOption()**  
 Creates an option that dismisses the Dialog.  
 Will not work if optionSelected() is overriden without its super being called.
