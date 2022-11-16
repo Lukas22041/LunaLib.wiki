@@ -18,7 +18,7 @@ All variables here can be used anywhere within the class.
 **Default Colors:** playerColor, brightPlayerColor, darkPlayercolor, highlightColor, positiveColor, negativeColor, textColor
 
 ## Methods
-Non-Exhaustive list of some of the methods. Most methods from InteractionDialogPlugin can still be called, except init()
+Non-Exhaustive list of some of the methods. Most methods from InteractionDialogPlugin can still be overriden, except init()
 
 **start()**  
 Gets called by the Wrapper after the class initialised. It is the only method that has to be implemented.
