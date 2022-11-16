@@ -35,3 +35,6 @@ Will not work if optionSelected() is overriden without its super being called.
 Creates a cost panel, requires a map of Commodity IDs and the cost. Setting Border to true/false creates a visual border around the cost panel.  
 Returns true if the players cargo contains all required commodities.  
 
+**triggerDefenders**  
+Creates a battle with Defenders, if a fleet is found in the local memory $defenderFleet.
+Calls defeatedDefenders() after the fight.
