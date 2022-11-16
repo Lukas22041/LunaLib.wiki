@@ -36,7 +36,7 @@ public class Example
 The First Variable in getString() is the ModID, secondly is the FieldID, and lastly is a boolean checking if the value is save-specifc or not. 
 If "newGame" is set to true in the LunaSettings.csv, this has to be set to true, otherwise set it to false.
 
-NewGame Settings are inserted in to memory onNewGame() in LunaLib's modplugin, so i suggest to only load Variables in one of the other onNewGame() methods, to ensure that you arent calling them before the Settings are available. Global Settings should be available at all times, except ApplicationLoad.
+NewGame Settings are inserted in to memory during starsectors onNewGame() call, so i suggest to only load Variables in one of the other onNewGame() methods, to ensure that you arent calling them before the Settings are available. Global Settings should be available at all times, except onApplicationLoad.
 
 If you want to keep LunaLib as a soft dependency, you want to surround the call with a check. This way users could use your mod without this dependency (asuming no other functions of the Library are used), aslong as you provide some default setting to your variable.
 
