@@ -14,7 +14,7 @@ Extension Functions are functions that can visibly add functions to other Classe
 ```
 
 ``getPlanetsWithCondition()`` is not part of SectorAPI, as LunaUtils adds it, but you can use it as if it is part of SectorAPI.  
-Currently, most parts of ``LunaUtils.FactionUtils`` and ``LunaUtils.SectorUtils`` have extension functions for them in ``SectorAPI`` and ``FactionAPI``.
+Currently, most methods from ``LunaUtils.FactionUtils`` and ``LunaUtils.SectorUtils`` have extension functions for them in ``SectorAPI`` and ``FactionAPI``.
 
 All extensions can be found under the ``lunalib.lunaExtensions.*`` package.
 
