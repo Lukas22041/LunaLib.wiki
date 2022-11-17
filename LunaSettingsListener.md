@@ -4,7 +4,7 @@ settings are changed.
 To use this listener, just implement the interface "LunaSettingsListener".  
 Due to some jankiness with Starsectors CampaignListener, this Listener instead implements EveryFrameScript, so you have to add all of EveryFrameScripts methods, plus the LunaSettingsListeners own ``settingsChanged()`` Method.
 
-Once done, make sure to either add the script to the Sector.
+Once done, make sure to either add the script to the Sector through Global.getSector().addTransientScript() or Global.getSector().addScript().  
 Afterwards, whenever the Settings Menu is used to Save variables, ``settingsChanged()`` is called.
 
 ```Java
