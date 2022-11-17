@@ -5,7 +5,7 @@ It can read and save Settings from within the game, either during the process of
 
 ## Why use this, instead of MagicSettings?
 Both implementations come with advantages and disadvantages. 
-MagicSettings is slightly faster to implement, and allows Lists and Maps in its configs. LunaSettings in exchange comes with the ability to:  
+MagicSettings is faster to implement, and allows Lists and Maps in its configs. LunaSettings in exchange comes with the ability to:  
 -> Modify settings ingame  
 -> Persist through different mod versions, as the data is not stored in the mod folder  
 -> Have configs be save-specific.  
