@@ -1,4 +1,4 @@
-Since users can modify values whiole the game is open, LunaLib adds a Listener that can be used to re-adjust values whenever
+Since users can modify values while the game is open, LunaLib adds a Listener that can be used to reload values whenever
 settings are changed. Alternatively you could reload Settings on SaveLoad, but that is less convenient and requires the user to be aware of that downside.  
 
 To use this listener, just implement the interface "LunaSettingsListener".  
