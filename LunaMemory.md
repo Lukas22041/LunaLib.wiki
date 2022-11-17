@@ -47,7 +47,17 @@ public class IntelMessage
         LunaMisc.createIntelPopup("Title", string);
     }
 }
+```
 
+The Constructor also allows adding a default value that is to be set on instantiation. This avoids the objecting returning null if no value was set yet.
+
+```Java
+    LunaMemory memory = new LunaMemory("VariableID", "TestString", Global.getSector().getEntityById("Jangala"));
+
+    public void exampleMethod()
+    {
+        Boolean stringFromJangala = memory.getBoolean();
+    }
 ```
 
 Keep in mind that using this class Outside of a Campaign context will cause issues, as MemoryAPI is a CampaignEngine class.
