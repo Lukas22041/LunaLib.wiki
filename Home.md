@@ -27,6 +27,7 @@ While this is not intended to be a community-driven library like MagicLib, if yo
 **Misc**
 
 * [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
+* [LunaExtensions]()
 
 ## Credits
 **SpeedRacer, President Matt Damon:** Provided me with help for the Custom UI Screens.  
