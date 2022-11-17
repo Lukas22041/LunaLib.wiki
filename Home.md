@@ -3,8 +3,6 @@
 The Wiki for the LunaLib mod. You can find explanations and examples of available features within the Lib here.  
 LunaLib looks to extend or add some features to the base game, and provide some classes that serve to bring a bit of utility to the modder.  
 
-While this is not intended to be a community-driven library like MagicLib, if you feel like you have something you want to add, feel free to message me on discord at @Lukas04#0856. The Library itself is fully written in Kotlin. 
-
 ## Wiki
 * [Integrating LunaLib in to your mod](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaLib-in-to-your-mod)
 
