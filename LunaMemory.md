@@ -56,7 +56,7 @@ The Constructor also allows adding a default value that is to be set on instanti
 
     public void exampleMethod()
     {
-        Boolean stringFromJangala = memory.getBoolean();
+        String stringFromJangala = memory.getString();
     }
 ```
 
