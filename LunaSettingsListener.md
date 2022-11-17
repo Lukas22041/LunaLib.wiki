@@ -1,5 +1,5 @@
 Since you can expect users to modify values while the game is open, LunaLib adds a Listener that can be used to re-adjust values whenever
-settings are changed.  
+settings are changed. Alternatively you could reload Settings on SaveLoad, but that is less elegant and requires the user to be aware of that downside.
 
 To use this listener, just implement the interface "LunaSettingsListener".  
 Due to some jankiness with Starsectors CampaignListener, this Listener instead implements EveryFrameScript, so you have to add all of EveryFrameScripts methods, plus the LunaSettingsListeners own ``settingsChanged()`` Method.
