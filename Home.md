@@ -20,14 +20,14 @@ While this is not intended to be a community-driven library like MagicLib, if yo
 
 **Util**
 
-* [LunaUtils](https://github.com/Lukas22041/LunaLib/wiki/LunaUtils)
+* [LunaUtils](https://github.com/Lukas22041/LunaLib/wiki/LunaUtils)  
+* [LunaExtensions](https://github.com/Lukas22041/LunaLib/wiki/LunaExtensions)
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
 * [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)
 
 **Misc**
 
 * [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
-* [LunaExtensions]()
 
 ## Credits
 **SpeedRacer, President Matt Damon:** Provided me with help for the Custom UI Screens.  
