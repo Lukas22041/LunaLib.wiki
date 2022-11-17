@@ -49,7 +49,7 @@ public class IntelMessage
 }
 ```
 
-The Constructor also allows adding a default value that is to be set on instantiation if the memory ID results null. This avoids the objecting returning null if no value was set yet.
+The Constructor also allows adding a default value that is to be set on instantiation if the memory under the set ID results null . This avoids the object returning null if no value was set yet.
 
 ```Java
     LunaMemory memory = new LunaMemory("VariableID", "TestString", Global.getSector().getEntityById("Jangala"));
