@@ -38,6 +38,8 @@ public class Example
 {
     public void exampleMethod()
     {
+        LunaUtils.SectorUtils.getFactionsWithMarkets();
+
         LunaUtils.SectorUtils.getCustomEntitiesWithType("comm_relay");
         
         LunaUtils.SectorUtils.getPlanetsWithType("toxic");
