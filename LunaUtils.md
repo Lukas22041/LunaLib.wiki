@@ -25,9 +25,9 @@ public class Example
 }
 ```
 
-## EntityUtils
+## SectorUtils
 
-Adds several methods related to finding Entities in the sector.
+Adds several methods related to the SectorAPI that i felt were missing.
 
 ```Java
 import com.fs.starfarer.api.impl.campaign.ids.Conditions;
@@ -38,12 +38,12 @@ public class Example
 {
     public void exampleMethod()
     {
-        LunaUtils.EntityUtils.getCustomEntitiesWithType("comm_relay");
+        LunaUtils.SectorUtils.getCustomEntitiesWithType("comm_relay");
         
-        LunaUtils.EntityUtils.getPlanetsWithType("toxic");
-        LunaUtils.EntityUtils.getPlanetsWithCondition(Conditions.RUINS_VAST);
+        LunaUtils.SectorUtils.getPlanetsWithType("toxic");
+        LunaUtils.SectorUtils.getPlanetsWithCondition(Conditions.RUINS_VAST);
         
-        LunaUtils.EntityUtils.getSystemsWithTag(Tags.THEME_REMNANT_MAIN);
+        LunaUtils.SectorUtils.getSystemsWithTag(Tags.THEME_REMNANT_MAIN);
     }
 }
 ```
