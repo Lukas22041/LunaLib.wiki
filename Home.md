@@ -21,12 +21,12 @@ If something isnt clear or you need some help, feel free to ask me on discord at
 **Util**
 
 * [LunaUtils](https://github.com/Lukas22041/LunaLib/wiki/LunaUtils)  
-* [LunaExtensions](https://github.com/Lukas22041/LunaLib/wiki/LunaExtensions)
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
 * [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)
 
 **Misc**
 
+* [LunaExtensions](https://github.com/Lukas22041/LunaLib/wiki/LunaExtensions)
 * [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
 
 ## Credits
