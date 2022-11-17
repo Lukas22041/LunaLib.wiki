@@ -28,7 +28,3 @@ If something isnt clear or you need some help, feel free to ask me on discord at
 
 * [LunaExtensions](https://github.com/Lukas22041/LunaLib/wiki/LunaExtensions)
 * [LunaCMDs](https://github.com/Lukas22041/LunaLib/wiki/LunaCMDs)
-
-## Credits
-**SpeedRacer, President Matt Damon:** Provided me with help for the Custom UI Screens.  
-**Wisp:** Generaly very helpful, helped with getting to know Kotlin. LunaMemory is inspired by his Memory Delegates.
