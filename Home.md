@@ -6,13 +6,13 @@ LunaLib looks to extend or add some features to the base game, and provide some 
 While this is not intended to be a community-driven library like MagicLib, if you feel like you have something you want to add, feel free to message me on discord at @Lukas04#0856.  
 
 ## Wiki
-
 * [Integrating LunaLib in to your mod](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaLib-in-to-your-mod)
 
 **LunaSettings**
 
 * [Integrating LunaSettings](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaSettings)
 * [LunaSettings.CSV](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV)
+* [LunaSettingsListener](https://github.com/Lukas22041/LunaLib/wiki/LunaSettingsListener)
 
 **Wrappers**
 
