@@ -22,7 +22,7 @@ public class IntelMessage
     public void sendIntelMessage()
     {
         String string = message.getString();
-        LunaMisc.createIntelPopup("Title", string);
+        LunaUtil.createIntelMessage("Title", string);
     }
 }
 
