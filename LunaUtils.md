@@ -1,1 +1,2 @@
-A Collection of Utility methods that dont fit within other classes.
+A Collection of Utility methods that fill gaps within the Vannila API.
+If you use Kotlin, many of those are integrated within Extension functions, check [this part of the wiki for information on that.]()
