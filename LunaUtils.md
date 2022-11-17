@@ -38,6 +38,7 @@ public class Example
 {
     public void exampleMethod()
     {
+        //Returns all factions that own atleast one Market in the sector.
         LunaUtils.SectorUtils.getFactionsWithMarkets();
 
         LunaUtils.SectorUtils.getCustomEntitiesWithType("comm_relay");
