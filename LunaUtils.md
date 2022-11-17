@@ -1,2 +1,2 @@
-A Collection of Utility methods that fill gaps within the Vannila API.
-If you use Kotlin, many of those are integrated within Extension functions, check [this part of the wiki for information on that.]()
+A Collection of Utility methods that fill gaps within the Vannila API.  
+If you use Kotlin, many of those are integrated within Extension functions, check [this part of the wiki for information on that.](https://github.com/Lukas22041/LunaLib/wiki/LunaExtensions)
