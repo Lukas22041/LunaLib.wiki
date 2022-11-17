@@ -12,13 +12,13 @@ public class Example
 
     public void exampleMethod()
     {
-        //Gets time in ingame days.
+        //Gets time since creation in ingame days.
         Float daysSinceTimerStarted = timer.getDays();
 
-        //Gets time in seconds, by converting days to the average time a day takes.
+        //Gets time in seconds, by converting days to the average amount of seconds an ingame day takes.
         Float secondsSinceTimerStarted = timer.getSeconds();
 
-        //Assigns the current time as a new timestamp
+        //Assigns the current time as the new timestamp
         timer.reset();
 
         //Assigns a custom timestamp to the timer.
