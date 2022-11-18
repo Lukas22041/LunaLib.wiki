@@ -69,3 +69,8 @@ If you need to, you can delete the file and it will be re-generated on the next 
 Any data marked as "newGame" gets saved in to the Global Sector Memory after the save gets created, and wont appear in the .json.
 This also means that, if save-specific data needs to be used in Combat, it has to be loaded before the start of combat.
 
+## Examples
+There are a few examples that can be compared against to make integrating this feature easier.  
+The LunaSettings.CSV in LunaLib itself includes a few examples, which can be seen ingame in LunaLibs own Settings tab.  
+One of them is the Hotkey Setting, which the useage of you can find [here](https://github.com/Lukas22041/LunaLib/blob/main/src/lunalib/lunaSettings/LunaSettingsHotkeyListener.kt)
+
