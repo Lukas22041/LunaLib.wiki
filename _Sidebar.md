@@ -13,9 +13,9 @@
 
 * [LunaInteractionDialog](https://github.com/Lukas22041/LunaLib/wiki/LunaInteractionPlugin)
 
-**Util**
+**LunaUtil**
 
-* [LunaUtils](https://github.com/Lukas22041/LunaLib/wiki/LunaUtils)  
+* [LunaMisc](https://github.com/Lukas22041/LunaLib/wiki/LunaUtils)  
 * [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)
 * [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)
 
