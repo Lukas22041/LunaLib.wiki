@@ -56,6 +56,7 @@ If its set to false, the Setting applies to all saves.
 ## maxValue
 
 Sets a maximum size for a value, only applies to Ints and Doubles.
+Will be set to a default value if nothing is entered.
 
 ## tags
 
