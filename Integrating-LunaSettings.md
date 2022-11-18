@@ -72,5 +72,9 @@ This also means that, if save-specific data needs to be used in Combat, it has t
 ## Examples
 There are a few examples that can be compared against to make integrating this feature easier.  
 The LunaSettings.CSV in LunaLib itself includes a few examples, which can be seen ingame in LunaLibs own Settings tab.  
-One of them is the Hotkey Setting, which the useage of you can find [here](https://github.com/Lukas22041/LunaLib/blob/main/src/lunalib/lunaSettings/LunaSettingsHotkeyListener.kt)
+
+One of them is the Hotkey Setting, which the useage of you can find [here](https://github.com/Lukas22041/LunaLib/blob/main/src/lunalib/lunaSettings/LunaSettingsHotkeyListener.kt).
+
+It checks the setting for the hotkey, checks what String the hotkey enum returns, and then uses that to check when a hotkey is pressed.  
+It also integrates the [LunaSettingsListener](https://github.com/Lukas22041/LunaLib/wiki/LunaSettingsListener) to update the hotkey whenever Settings were saved, instead of checking for the config every frame.
 
