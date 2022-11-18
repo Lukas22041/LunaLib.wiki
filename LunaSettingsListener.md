@@ -1,7 +1,7 @@
 Since users can modify values while the game is open, LunaLib adds a Listener that can be used to reload values whenever
 settings are changed. Alternatively you could reload Settings on SaveLoad, but that is less convenient and requires the user to be aware of that downside.  
 
-To use this listener, just implement the interface "LunaSettingsListener".  
+To use this listener, just implement the ``LunaSettingsListener`` interface.  
 After implementing it, you need to add its only method ``public void settingsChanged()`` to your Class.  
 Then you want to add the listener using ``Global.getSector().getListenerManager().addListener(this, true);``
 
