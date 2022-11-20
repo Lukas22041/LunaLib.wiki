@@ -53,6 +53,11 @@ This makes the variable save-dependant, meaning it can be different for each sav
 
 If its set to false, the Setting applies to all saves.
 
+## minValue
+
+Sets a minimum size for a value, only applies to Ints and Doubles.
+Will be set to a default value if nothing is entered.
+
 ## maxValue
 
 Sets a maximum size for a value, only applies to Ints and Doubles.
