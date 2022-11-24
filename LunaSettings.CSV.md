@@ -65,6 +65,15 @@ Will be set to a default value if nothing is entered.
 
 ## tags
 
-Unused, reserved for later use.
+Tags are seperated by comma, and trailing whitespaces are automaticly removed.
+
+**spacing:**  
+The ``spacing:`` tag lets you change how much space a setting takes up. If you want some longer text for example, you can enter ``spacing:3``, which gives you a row that is 3 times larger than the standard size. If you want a very small row, you can input ``spacing:0.5``. Its recommended to not go below 0.5, and Enums should preferably stay at default or larger.
+
+**noBorder:**   
+The ``noBorder`` tag will remove the top and bottom border around a Setting.
+
+**noHighlight:**  
+The ``noHighlight`` tag causes there to be no mouse-over highlight over a Setting.
 
 
