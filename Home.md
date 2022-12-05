@@ -23,7 +23,8 @@ If something isnt clear or you need some help, feel free to ask me on discord at
 * [LunaMisc](https://github.com/Lukas22041/LunaLib/wiki/LunaMisc)  
 * [CampaignUtils](https://github.com/Lukas22041/LunaLib/wiki/CampaignUtils)  
 -> [LunaMemory](https://github.com/Lukas22041/LunaLib/wiki/LunaMemory)  
--> [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)
+-> [LunaTimer](https://github.com/Lukas22041/LunaLib/wiki/LunaTimer)  
+-> [LunaProcgen](https://github.com/Lukas22041/LunaLib/wiki/LunaProcgen)
 
 **Misc**
 
