@@ -32,6 +32,10 @@ Creates a button, if the button is checked, it returns true, if not, it saves as
 Creates a button that opens a selection for a preset of options. Gets saved as a String.  
 The Presets are set by comma-separated values in the defaultValue column, with the first value before the first comma being the default Value for the Setting.
 
+**Keycode**  
+Creates a setting that can listen to a Keyboard input and save it. The value gets saved as an Int.  
+The Keycodes are equivelant to the values found in java's ``Keyboard`` class
+
 **Text**  
 This type creates a Text row, with the defaultValue being the content of it. Used to put further context in to your Settings page.
 
