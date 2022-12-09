@@ -50,7 +50,7 @@ Text written in to this column will show up on the Tooltip that pops up when hov
 
 ## newGame
 
-**Deprecation:** This aspect of the mod will likely be removed in a soon to be update.
+**Deprecation:** This aspect of the mod will likely be removed in a soon to be update, with all settings always appearing at all times.
 
 newGame can be set to true or false.  
 If its set to true, the Setting will only be visible from the new game creation screen, and not from the F2 menu.  
