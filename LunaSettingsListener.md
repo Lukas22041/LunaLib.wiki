@@ -13,6 +13,7 @@ import lunalib.lunaSettings.LunaSettingsListener;
 
 public class Example implements LunaSettingsListener {
 
+    double exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble");
     //Adds the listener when the class gets innitialized
     public Example()
     {
@@ -22,12 +23,10 @@ public class Example implements LunaSettingsListener {
         Global.getSector().getListenerManager().addListener(this, true);
     }
 
-    double exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble", false);
-
     //Gets called whenever settings are saved while in the Campaign.
     @Override
     public void settingsChanged() {
-        exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble", false);
+        exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble");
     }
 }
 ```
