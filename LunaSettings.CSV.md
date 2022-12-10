@@ -48,17 +48,6 @@ Has to be a number for Ints and Doubles, Any Kind of text for Strings, true or f
 
 Text written in to this column will show up on the Tooltip that pops up when hovering over a setting.
 
-## newGame
-
-**Deprecation:** This aspect of the mod will likely be removed in a soon to be update, with all settings always appearing at all times.
-
-newGame can be set to true or false.  
-If its set to true, the Setting will only be visible from the new game creation screen, and not from the F2 menu.  
-The value will also be saved in to the sectors memory instead of in to the json. 
-This makes the variable save-dependant, meaning it can be different for each save, but also means it cant be modified afterwards.  
-
-If its set to false, the Setting applies to all saves.
-
 ## minValue
 
 Sets a minimum size for a value, only applies to Ints and Doubles.
