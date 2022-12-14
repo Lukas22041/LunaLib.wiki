@@ -39,6 +39,9 @@ The Keycodes are equivelant to the values found in java's ``Keyboard`` class
 **Text**  
 This type creates a Text row, with the defaultValue being the content of it. Used to put further context in to your Settings page.
 
+**Header**  
+This type creates a Header, with the defaultValue settings its name.
+
 ## defaultValue
 
 The Default Value for the variable. This will be applied on the first load, or when the "Reset Settings" Button is pressed.  
