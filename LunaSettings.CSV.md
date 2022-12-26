@@ -38,6 +38,11 @@ The Keycodes are equivelant to the values found in java's ``Keyboard`` class
 
 **Important**: lwjgl automaticly converts key's that it does not recognize to a Keycode of 0. Make sure to have your conditions check that the keys code is not 0. 
 
+
+**Color**  
+Creates a setting that lets users pick a color using RGBA values. The default value needs to be an RGBA value seperated by commas, like this:  
+R, G, B, A
+
 **Text**  
 This type creates a Text row, with the defaultValue being the content of it. Used to put further context in to your Settings page.
 
