@@ -36,7 +36,7 @@ The Presets are set by comma-separated values in the defaultValue column, with t
 Creates a setting that can listen to a Keyboard input and save it. The value gets saved as an Int.  
 The Keycodes are equivelant to the values found in java's ``Keyboard`` class
 
-Important: lwjgl automaticly converts key's that it does not recognize to a Keycode of 0. Make sure to have your conditions check that the keys code is not 0. 
+**Important**: lwjgl automaticly converts key's that it does not recognize to a Keycode of 0. Make sure to have your conditions check that the keys code is not 0. 
 
 **Text**  
 This type creates a Text row, with the defaultValue being the content of it. Used to put further context in to your Settings page.
