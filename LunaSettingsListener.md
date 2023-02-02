@@ -25,7 +25,7 @@ public class Example implements LunaSettingsListener {
 
     //Gets called whenever settings are saved while in the Campaign.
     @Override
-    public void settingsChanged() {
+    public void settingsChanged(String modID) {
         exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble");
     }
 }
