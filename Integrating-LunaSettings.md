@@ -1,13 +1,7 @@
 LunaSettings is an UI-Based Config Solution.  
 It can read and save Settings from within the game, either during the process of creating a new game, or in the middle of a save.   
 
-![](https://media.discordapp.net/attachments/1016810965569916948/1070774142892257290/image.png?width=1606&height=904)
-
-## Why use this, instead of MagicSettings?
-Both implementations come with advantages and disadvantages. 
-MagicSettings is faster to implement, and allows Lists and Maps in its configs. LunaSettings in exchange comes with the ability to:  
--> Modify settings ingame  
--> Persist through different mod versions, as the data is not stored in the mod folder  
+![](https://media.discordapp.net/attachments/1016810965569916948/1070774142892257290/image.png?width=1606&height=904)  
 
 ## **Getting Started**
 
