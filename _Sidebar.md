@@ -9,6 +9,10 @@
 * [LunaSettings.CSV](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV)
 * [LunaSettingsListener](https://github.com/Lukas22041/LunaLib/wiki/LunaSettingsListener)
 
+**LunaDebug**
+
+* [LunaSnippets](https://github.com/Lukas22041/LunaLib/wiki/LunaSnippets)
+
 **LunaUtil**
 
 * [CampaignUtils](https://github.com/Lukas22041/LunaLib/wiki/CampaignUtils)  
