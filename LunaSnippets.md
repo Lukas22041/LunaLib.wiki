@@ -1,4 +1,4 @@
-Snippets are a feature inspired by Console Commands, but instead of being executed through a Console, they are listed cards in an UI window.
+Snippets are an alternative to console commands, instead of being executed through a Console, they are listed cards in an UI window.
 The benefits are that new Snippets are easier to discover and that the output window can be used to display any TooltipMakerAPI UI elements.
 
 A Snippet can be made by implementing the ``LunaSnippet`` Interface.
