@@ -53,6 +53,7 @@ Has to be a number for Ints and Doubles, Any Kind of text for Strings, true or f
 
 Text written in to this column will show up as the description below the name.
 The description text can be highlighted by surrounding it like this: "I am highlighting [this]", causing "this" to be highlighted with the standard highlighting color.
+
 Note: previously named "fieldTooltip". For compatibilities sake, both column names are allowed, but fieldDescription should be used.
 
 ## minValue
