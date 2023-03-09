@@ -14,6 +14,7 @@ The Display name of the Variable
 ## fieldType
 
 The Field Type decides what kind of UI Element will get displayed for your variable, and as what it will be saved.  
+ 
 The Different FieldTypes are: 
  
 **Int**  
