@@ -39,6 +39,7 @@ Creates a color picker with a slider and hex input field. Is saved as a hex valu
 
 **Text**  
 This type creates a Text row, with the defaultValue being the content of it. Used to put further context in to your Settings page.
+Text can be highlighted by surrounding it like this: "I am highlighting [this]", causing "this" to be highlighted with the standard highlighting color.
 
 **Header**  
 This type creates a Header, with the defaultValue settings its name.
@@ -51,6 +52,7 @@ Has to be a number for Ints and Doubles, Any Kind of text for Strings, true or f
 ## fieldDescription
 
 Text written in to this column will show up as the description below the name.
+The description text can be highlighted by surrounding it like this: "I am highlighting [this]", causing "this" to be highlighted with the standard highlighting color.
 Note: previously named "fieldTooltip". For compatibilities sake, both column names are allowed, but fieldDescription should be used.
 
 ## minValue
