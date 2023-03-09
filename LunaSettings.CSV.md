@@ -14,9 +14,9 @@ The Display name of the Variable
 ## fieldType
 
 The Field Type decides what kind of UI Element will get displayed for your variable, and as what it will be saved.  
- 
+
 The Different FieldTypes are: 
- 
+
 **Int**  
 Creates a field for an Integer value, the Textfield only accepts whole Numbers.
 
@@ -53,6 +53,7 @@ Has to be a number for Ints and Doubles, Any Kind of text for Strings, true or f
 ## fieldDescription
 
 Text written in to this column will show up as the description below the name.
+
 The description text can be highlighted by surrounding it like this: "I am highlighting [this]", causing "this" to be highlighted with the standard highlighting color.
 
 Note: previously named "fieldTooltip". For compatibilities sake, both column names are allowed, but fieldDescription should be used.
