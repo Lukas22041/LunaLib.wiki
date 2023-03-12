@@ -68,5 +68,8 @@ Will be set to a default value if nothing is entered.
 Sets a maximum size for a value, only applies to Ints and Doubles.
 Will be set to a default value if nothing is entered.
 
+## tab
 
+This column generates tabs. Any Empty row will be assigned to the "General" Tab, which also only gets created if there are empty rows.
+Any Config under the same assigned Tab will be displayed under it together.
 
