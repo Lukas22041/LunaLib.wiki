@@ -12,6 +12,7 @@ If something isnt clear or you need some help, feel free to ask me on discord at
 
 * [Integrating LunaSettings](https://github.com/Lukas22041/LunaLib/wiki/Integrating-LunaSettings)
 * [LunaSettings.CSV](https://github.com/Lukas22041/LunaLib/wiki/LunaSettings.CSV)
+* [LunaSettingsConfig.json](https://github.com/Lukas22041/LunaLib/wiki/LunaSettingsConfig.json)
 * [LunaSettingsListener](https://github.com/Lukas22041/LunaLib/wiki/LunaSettingsListener)
 
 **LunaDebug**
