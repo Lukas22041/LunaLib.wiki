@@ -38,6 +38,11 @@ The Keycodes are equivelant to the values found in java's ``Keyboard`` class
 **Color**  
 Creates a color picker with a slider and hex input field. Is saved as a hex value.
 
+**Radio**  
+Creates multiple choices, out of which only one can be selected, and can be retrieved as a String.  
+The defaultValue selects which choice is selected by default, the secondaryValue creates the list of choices. 
+Choices are seperated by comma, and spaces are automaticly trimmed.  
+
 **Text**  
 This type creates a Text row, with the defaultValue being the content of it. Used to put further context in to your Settings page.
 Text can be highlighted by surrounding it like this: "I am highlighting [this]", causing "this" to be highlighted with the standard highlighting color.
@@ -48,7 +53,10 @@ This type creates a Header, with the defaultValue settings its name.
 ## defaultValue
 
 The Default Value for the variable. This will be applied on the first load, or when the "Reset Settings" Button is pressed.  
-Has to be a number for Ints and Doubles, Any Kind of text for Strings, true or false for Booleans, and a comma-separated List of Text for Enums
+
+## secondaryValue
+
+Currently only used for radio buttons.
 
 ## fieldDescription
 
