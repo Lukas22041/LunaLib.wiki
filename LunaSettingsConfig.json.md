@@ -7,6 +7,7 @@ Lunalib itself holds a file that you can copy under the same location.
 
 ```json
 {
+    #change the id to your mod id.
     "lunalib": {
 
         #If not "", loads a custom icon for the mod in the settings menu.
