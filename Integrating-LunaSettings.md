@@ -27,7 +27,7 @@ public class Example
 {
     public void exampleMethod()
     {
-        String exampleString = LunaSettings.getString("ModID", "FieldID", false);
+        String exampleString = LunaSettings.getString("ModID", "FieldID");
     }
 }
 
