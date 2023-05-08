@@ -16,7 +16,7 @@ public class ExampleSettingsListener implements LunaSettingsListener {
 
     double exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble");
 
-    //Gets called whenever settings are saved while in the Campaign.
+    //Gets called whenever settings are saved in the campaign or the main menu.
     @Override
     public void settingsChanged(String modID) {
         exampleDouble = LunaSettings.getDouble("lunalib", "luna_testDouble");
