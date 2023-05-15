@@ -6,8 +6,8 @@ Keep in mind that settings could be saved from the Main Menu or from the Campaig
 To use this listener, just implement the ``LunaSettingsListener`` interface.  
 After implementing it, you need to add its only method ``public void settingsChanged()`` to your Class.  
 
-Then you want to add the listener using ``LunaSettings.addListener(new ExampleSettingsListener());``
-This is best done in OnApplicationLoad in your mod plugin.
+Then you want to add the listener using ``LunaSettings.addSettingsListener(new ExampleSettingsListener());``
+The listener remains for the entirety of the games runtime and adding it is best to add it OnApplicationLoad in your mod plugin.
 
 ```Java
 import com.fs.starfarer.api.Global;
