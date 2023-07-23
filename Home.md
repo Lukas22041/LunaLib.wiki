@@ -21,7 +21,7 @@ If something isnt clear or you need some help, feel free to ask me on discord at
 
 **LunaRefit**
 
-* [LunaRefit](https://github.com/Lukas22041/LunaLib/wiki/LunaSnippets)
+* [LunaRefit](https://github.com/Lukas22041/LunaLib/wiki/LunaRefit)
 
 **LunaUtil**
 
