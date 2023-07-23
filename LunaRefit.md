@@ -24,3 +24,9 @@ public class ExampleModPlugin extends BaseModPlugin {
     }
 }
 ```
+
+With this, you should now have a simple button called "Button" when opening the menu. Now you can use the overrides in the [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) class to customise the functionality of the button.
+
+## **Important**
+
+Most Methods in the ``BaseRefitButton`` class provide both a FleetMemberAPI and a ShipVariantAPI. Whenever your button wants to modify something on the variant, use the provided ShipVariantAPI. Do **NOT** use member.getVariant(). Modifying this variant usually has no effect while in the refit screen. Whenever you modify something about the variant, you want to call refreshVariant(), as otherwise changes will likely not be saved, and the refit screen wont update.
