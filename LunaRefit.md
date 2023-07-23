@@ -13,4 +13,14 @@ There are currently two ingame examples, one for a button that modifies the hull
 
 ## **Integrating**
 
-To get started, you have to create a new class and extend [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) from it.
+To get started, you have to create a new class and extend [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) from it. Then you want to add your own RefitButton to the ``LunaRefitManager``. This only needs to be done once, as buttons persist for the entire runtime of the application (unless removed through the LunaRefitManager). This also means that you want to avoid creating class-scope variables that refer to campaign objects in it, as that may cause a memory leak.
+
+```java
+public class ExampleModPlugin extends BaseModPlugin {
+
+    @Override
+    public void onApplicationLoad() {
+        LunaRefitManager.addRefitButton(new ExampleRefitButton());
+    }
+}
+```
