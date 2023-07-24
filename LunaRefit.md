@@ -13,7 +13,44 @@ There are currently two ingame examples, one for a button that modifies the hull
 
 ## **Integrating**
 
-To get started, you have to create a new class and extend [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) from it. Then you want to add your own RefitButton to the ``LunaRefitManager``. This only needs to be done once, as buttons persist for the entire runtime of the application (unless removed through the LunaRefitManager). This also means that you want to avoid creating class-scope variables that refer to campaign objects in it, as that may cause a memory leak.
+To get started, you have to create a new class and extend [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) from it. Below is an example of what that may look like.
+
+```java
+public class ExampleRefitButton extends BaseRefitButton {
+
+    @Override
+    public String getButtonName(FleetMemberAPI member, ShipVariantAPI variant) {
+        return "Install ITA";
+    }
+
+    @Override
+    public String getIconName(FleetMemberAPI member, ShipVariantAPI variant) {
+        return "graphics/hullmods/integrated_targeting_unit.png";
+    }
+
+    @Override
+    public void onClick(FleetMemberAPI member, ShipVariantAPI variant, InputEventAPI event, MarketAPI market) {
+        super.onClick(member, variant, event, market);
+
+        //Always use the provided ShipVariantAPI instead of calling member.getVariant(), as modifying the variant assigned to the member causes issues while in the refit screen.
+        variant.addPermaMod(HullMods.INTEGRATED_TARGETING_UNIT);
+
+        //Has to be called after modifying the variant
+        refreshVariant();
+
+        //We want the button to dissapear after installing the hullmod, so refresh the list to make shouldShow() run again.
+        refreshButtonList();
+    }
+
+    @Override
+    public boolean shouldShow(FleetMemberAPI member, ShipVariantAPI variant, MarketAPI market) {
+        return !variant.getPermaMods().contains(HullMods.INTEGRATED_TARGETING_UNIT);
+    }
+}
+```
+
+
+Then you want to add your own RefitButton to the ``LunaRefitManager``. This only needs to be done once, as buttons persist for the entire runtime of the application (unless removed through the LunaRefitManager). This also means that you want to avoid creating class-scope variables that refer to campaign objects in it, as that may cause a memory leak.
 
 ```java
 public class ExampleModPlugin extends BaseModPlugin {
@@ -25,7 +62,7 @@ public class ExampleModPlugin extends BaseModPlugin {
 }
 ```
 
-With this, you should now have a simple button called "Button" when opening the menu. Now you can use the overrides in the [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) class to customise the functionality of the button.
+If you were to follow this, you should now be able to see a "Install ITU" Button in refit, which on click would built-in Integrated Targeting Unit. You can look at the overrides in the [BaseRefitButton](https://github.com/Lukas22041/LunaLib/blob/main/src/LunaLib-Core/lunalib/lunaRefit/BaseRefitButton.java) class to see on how you can further customise the button.
 
 ## **Important**
 
