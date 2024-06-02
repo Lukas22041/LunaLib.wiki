@@ -21,6 +21,7 @@
 **LunaUtil**
 
 * [CampaignUtils](https://github.com/Lukas22041/LunaLib/wiki/CampaignUtils)  
+* [LunaCampaignRenderingPlugin](https://github.com/Lukas22041/LunaLib/wiki/LunaCampaignRenderingPlugin)
 
 **Misc**
 
